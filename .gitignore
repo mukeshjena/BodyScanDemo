@@ -8,3 +8,15 @@ dist/
 replay_pid*.log
 *.apk
 *.aab
+
+# Crash logs, caches, IDE, OS
+hs_err_pid*.log
+__pycache__/
+*.pyc
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+.cxx/
+.externalNativeBuild/
+captures/
