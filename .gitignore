@@ -1,0 +1,10 @@
+release-demo.jks
+keystore.properties
+build/
+.gradle/
+local.properties
+.kotlin/
+dist/
+replay_pid*.log
+*.apk
+*.aab
